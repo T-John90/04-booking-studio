@@ -54,7 +54,7 @@ booking-studio/
 
 ## API
 
-See the [level 3 README](../03-booking-api/README.md) or `server/openapi.yaml` for every endpoint, field and error code.
+See the [level 3 README](https://github.com/T-John90/03-booking-api#readme) or `server/openapi.yaml` for every endpoint, field and error code.
 
 ## License
 
